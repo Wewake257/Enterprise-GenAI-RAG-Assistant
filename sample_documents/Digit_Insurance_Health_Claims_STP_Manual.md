@@ -29,3 +29,4 @@ Incoming claims are dynamically assigned a Fraud Propensity Score (FPS, 0 to 100
 - STP Automated Decision: 12 minutes median processing time.
 - Level-1 Human Adjudicator Review: Within 4 hours of queue assignment.
 - FIU Field Investigation: Maximum 72-hour turnaround with geo-tagged photographic evidence.
+

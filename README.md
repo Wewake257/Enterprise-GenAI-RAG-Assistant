@@ -77,3 +77,4 @@ streamlit run app.py
 
 ## 6. Interview STAR Story (60-Second Elevator Pitch)
 > *"At TISS Mumbai, I recognized that enterprise consultants and risk officers spend hours searching through massive policy documents, while consumer LLMs hallucinate inaccurate regulations. I architected and built an end-to-end Enterprise RAG Chatbot using Python, LangChain concepts, and Streamlit. The system indexes institutional policies with semantic header tracking, executes sub-350ms cosine similarity retrieval, and enforces a strict zero-hallucination threshold that deflects ungrounded questions. It features automated PII scrubbing and generates citation-backed answers with exact document and section footnotes, cutting policy research time by 85% with zero hallucinated risk."*
+

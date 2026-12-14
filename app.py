@@ -200,3 +200,4 @@ if prompt:
         "citations": response["citations"],
         "status": response["status"]
     })
+

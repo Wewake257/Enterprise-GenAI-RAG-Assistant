@@ -29,3 +29,4 @@ Borrower risk scores are calculated using the institutional CreditShield scoring
 - **Special Mention Account 1 (SMA-1):** Overdue 31 to 60 days. Triggers tele-calling collections unit and credit line restriction.
 - **Special Mention Account 2 (SMA-2):** Overdue 61 to 90 days. Restructuring assessment or legal notice issuance.
 - **Non-Performing Asset (NPA):** Overdue 90+ days. Mandatory 15% provisioning and referral to asset recovery tribunal.
+

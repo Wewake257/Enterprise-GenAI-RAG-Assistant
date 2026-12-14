@@ -316,3 +316,4 @@ class EnterpriseRAGPipeline:
             "pii_flags": pii_flags,
             "chunks_retrieved": len(results)
         }
+

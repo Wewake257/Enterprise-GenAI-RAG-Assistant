@@ -38,3 +38,4 @@ Production RAG systems must comply with the following institutional SLAs:
 
 ## 6. Review & Continuous Monitoring
 The Model Risk Management (MRM) committee conducts quarterly audits of retrieval precision, query latency, user feedback logs, and drift in vector embedding distance distributions.
+
